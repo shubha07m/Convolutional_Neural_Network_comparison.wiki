@@ -7,3 +7,7 @@ The AT&T face recognition dataset having 40 subjects with 10 different mugshots 
 
 https://www.kaggle.com/kasikrit/att-database-of-faces
 
+To learn about the coding style for this project please visit below:
+
+https://www.mathworks.com/help/deeplearning/ug/transfer-learning-using-alexnet.html
+
